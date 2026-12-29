@@ -163,7 +163,39 @@ DLMS/
 
 ## Screenshots
 
-Application screenshots will be added soon.
+### Login
+![Login](Screenshots/Log-In.png)
+
+### Main Menu
+![Main Menu](Screenshots/MainMenuee.png)
+
+### People Management
+![People Management](Screenshots/PeopleManagement.png)
+
+### User Management
+![User Management](Screenshots/UserManagement.png)
+
+### Driver Management
+![Driver Management](Screenshots/DriverManagement.png)
+
+### Local Driving License Management
+![Local Licenses](Screenshots/LocalDrivingLicenseManagement.png)
+
+### Detain License
+![Detain License](Screenshots/DetainLicesenManagement.png)
+
+### Detained Licenses
+![Detained Licenses](Screenshots/ListDetainLicenses.png)
+
+### Application Types
+![Application Types](Screenshots/ManageApplicationTypes.png)
+
+### Test Types
+![Test Types](Screenshots/ManageTestTypes.png)
+
+### Account Settings
+![Account Settings](Screenshots/AccountSettings.png)
+
 
 ## Learning Objectives
 
