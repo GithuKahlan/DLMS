@@ -176,6 +176,15 @@ This project was developed to strengthen practical software engineering skills, 
 - Implementing real-world business rules and workflows.
 - Developing maintainable and reusable code.
 
+## Demo Login
+
+After executing `Database.sql` and `SeedData.sql`,
+use the following credentials to log in:
+
+- **Username:** demo
+- **Password:** Demo1234
+
+These credentials are for demonstration purposes only.
 
 ## Author
 
